@@ -20,8 +20,11 @@ A base deste trabalho foi construída a partir de uma fonte principal e compleme
 
 ### Fontes Utilizadas:
 
-1. **[Gestão do Tempo Completo.pdf]** - Material base do curso, contendo a metodologia dos 5 passos, conceitos neurocientíficos e técnicas práticas.  [Arquivo disponível neste repositório](./fontes/Gestão%20do%20tempo%20completo.pdf)
-
+1. **[Gestão do Tempo Completo.pdf]** - Material base do curso, contendo a metodologia dos 5 passos, conceitos neurocientíficos e técnicas práticas. 📄 [Arquivo disponível neste repositório](./fontes/Gestão%20do%20tempo%20completo.pdf)
+   - **Autor:** José Rafael Medeiros Filho
+   - **LinkedIn:** [Perfil do Autor](https://www.linkedin.com/in/rafael-medeiros-filho-41213a27/)
+   - **Conteúdo:** Transcrição da palestra sobre gestão do tempo e produtividade.
+   - 
 2. **"A Arte da Produtividade" - David Allen** - Referência sobre a metodologia GTD (Getting Things Done), que complementa o conceito de "tornar tudo físico e visível". 🔗 [Link para resumo](https://www.rhino.com.br/blog/gtd-a-metodologia-que-vai-revolucionar-sua-produtividade/)
 
 3. **"Neurociência da Produtividade" - Artigo Científico** - Aborda o funcionamento do córtex pré-frontal, amígdala e os imperativos biológicos mencionados no material. 🔗 [Link para artigo](https://www.scielo.br/j/epsic/a/artigo-neurociencia-produtividade)
@@ -287,3 +290,12 @@ Salvei estes prompts para usar em futuras revisões ou aplicar em outros temas d
 
 6.  **Prompt Anti-Alucinação:**
     > "[PERGUNTA OU SOLICITAÇÃO]. IMPORTANTE: Caso a informação não esteja nas fontes fornecidas, responda 'Informação não encontrada no material disponível'. Não invente ou adicione informações externas."
+
+## Créditos e Referências
+
+Este miniguia de estudo foi desenvolvido a partir do conteúdo da palestra do **José Rafael Medeiros Filho**, especialista em gestão do tempo e produtividade. Todo o conhecimento sintetizado aqui tem como base sua metodologia e seus ensinamentos.
+
+- **Palestrante e Autor do Conteúdo Original:** José Rafael Medeiros Filho
+- **Perfil no LinkedIn:** [Rafael Medeiros Filho](https://www.linkedin.com/in/rafael-medeiros-filho-41213a27/)
+
+A curadoria, os resumos, o glossário e os prompts foram desenvolvidos por mim como parte de um exercício de aprendizagem ativa com ferramentas de IA, utilizando o conteúdo do autor como fonte primária de estudo.
