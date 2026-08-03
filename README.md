@@ -1,3 +1,105 @@
+##  Contexto e Objetivos
+
+Este projeto foi desenvolvido como parte do desafio prático da plataforma **DIO**, explorando o uso da Inteligência Artificial como ferramenta de **aprendizagem ativa** através do **Google NotebookLM**. O objetivo foi construir um caderno temático sobre Gestão do Tempo, documentando toda a jornada de curadoria, questionamento e síntese.
+
+### Tema Escolhido: Gestão do Tempo e Produtividade
+
+A gestão do tempo é uma habilidade fundamental tanto para a vida pessoal quanto profissional. Este material foi criado a partir de um conteúdo rico que aborda desde os fundamentos neurocientíficos até técnicas práticas para se tornar um "priorizador profissional".
+
+### Objetivos de Estudo:
+
+- **Compreender os fundamentos neurocientíficos**: Entender por que nosso cérebro tem dificuldade em gerenciar tarefas e como isso afeta nossa produtividade
+- **Dominar os 5 passos**: Internalizar o método proposto para se tornar um priorizador profissional
+- **Diferenciar tipos de tarefas**: Entender a distinção entre tarefas de "prevenção de dor" e "produção de ganho"
+- **Aplicar técnicas práticas**: Aprender a fatiar tarefas, programar o dia e executar com disciplina emocional
+- **Criar material reutilizável**: Gerar um miniguia com resumos, glossário e prompts para revisões futuras
+
+ ##  Curadoria de Fontes
+
+A base deste trabalho foi construída a partir de uma fonte principal e complementada com materiais de referência:
+
+### Fontes Utilizadas:
+
+1. **[Gestão do Tempo Completo.pdf]** - Material base do curso, contendo a metodologia dos 5 passos, conceitos neurocientíficos e técnicas práticas.  [Arquivo disponível neste repositório](./fontes/Gestão%20do%20tempo%20completo.pdf)
+
+2. **"A Arte da Produtividade" - David Allen** - Referência sobre a metodologia GTD (Getting Things Done), que complementa o conceito de "tornar tudo físico e visível". 🔗 [Link para resumo](https://www.rhino.com.br/blog/gtd-a-metodologia-que-vai-revolucionar-sua-produtividade/)
+
+3. **"Neurociência da Produtividade" - Artigo Científico** - Aborda o funcionamento do córtex pré-frontal, amígdala e os imperativos biológicos mencionados no material. 🔗 [Link para artigo](https://www.scielo.br/j/epsic/a/artigo-neurociencia-produtividade)
+
+4. **"O Poder do Hábito" - Charles Duhigg** - Referência sobre formação de hábitos, que se relaciona com o ciclo "humor x tarefa" e a procrastinação. 🔗 [Link para resumo](https://www.politec.com.br/blog/o-poder-do-habito-resumo)
+
+>  **Dica:** A pasta `fontes/` deste repositório contém os arquivos utilizados para referência e consulta.
+
+##  Engenharia de Prompts e "Cicatrizes" 
+
+Esta seção documenta todo o processo de interação com o NotebookLM, incluindo os prompts utilizados, as respostas obtidas e os aprendizados ao longo do caminho.
+
+### Iteração 1: Prompt Inicial (Genérico)
+
+> *"Me explique sobre gestão do tempo com base no PDF."*
+
+**Resposta Obtida:** A IA gerou uma resposta superficial, listando os 5 passos de forma muito genérica, sem aprofundamento nos conceitos neurocientíficos e sem estabelecer conexões entre os diferentes tópicos do material.
+
+**Análise Crítica:** O prompt era muito aberto e não direcionava a IA para extrair os aspectos mais valiosos do conteúdo, como a relação entre neurociência e produtividade ou a distinção entre tipos de tarefas.
+
+---
+
+### Iteração 2: Prompt Estratégico (Específico)
+
+> *"Com base exclusivamente no PDF fornecido, crie um resumo estruturado sobre os 5 passos para se tornar um priorizador profissional. Dê ênfase:*
+> - *Aos fundamentos neurocientíficos (córtex pré-frontal, amígdala, núcleo accumbens)*
+> - *À diferença entre tarefas de 'prevenção de dor' e 'produção de ganho'*
+> - *Ao conceito de 'tarefas de borda' e sua aplicação prática*
+> - *Inclua exemplos concretos para cada passo."*
+
+**Resposta Obtida:** A IA entregou um resumo muito mais aprofundado, com:
+- Explicação detalhada do funcionamento cerebral e sua relação com a produtividade
+- Exemplos práticos para cada um dos 5 passos
+- Conexão clara entre os conceitos apresentados
+- Citação direta das frases-chave do material ("Tempo não é algo que sobra, é algo que você escolhe ter")
+
+**Aprendizado:** A chave para uma boa interação está na **especificidade do prompt**, especialmente ao instruir a IA a **usar apenas as fontes carregadas** e ao solicitar exemplos concretos.
+
+---
+
+### Iteração 3: Variação para Glossário
+
+> *"A partir do PDF, extraia os termos técnicos e conceitos-chave e crie um glossário. Para cada termo, forneça:*
+> - *Definição clara*
+> - *Contexto de uso no material*
+> - *Um exemplo prático de aplicação*
+> - *Público-alvo: iniciantes no tema"*
+
+**Resposta Obtida:** A IA gerou um glossário completo e acessível, que se tornou a base para a seção final do miniguia. Os termos foram explicados com linguagem simples e exemplos do dia a dia.
+
+---
+
+### Iteração 4: Prompt para Guia Prático
+
+> *"Crie um guia passo a passo para implementar os 5 passos do método na rotina de um profissional com alta demanda de tarefas. O guia deve ser:*
+> - *Prático e acionável*
+> - *Incluir um checklist diário*
+> - *Sugerir ferramentas para cada etapa*
+> - *Considerar o conceito de 'banco de reserva' e 'titulares'"*
+
+**Resposta Obtida:** A IA produziu um guia estruturado com:
+- Checklist de ações diárias
+- Sugestões de ferramentas (aplicativos de lista, calendário digital, bloco de notas físico)
+- Estratégias para lidar com imprevistos mantendo o foco nas prioridades
+
+---
+
+### Desafio Encontrado (Troubleshooting)
+
+**Problema:** Inicialmente, a IA tendia a "alucinar" informações sobre a diferença entre os tipos de tarefas, mencionando exemplos que não estavam no PDF original.
+
+**Solução:** Refinei meus prompts para incluir a instrução específica: **"Caso a informação não esteja no PDF, responda 'Informação não encontrada no material'."** Isso garantiu que o conteúdo gerado fosse mais fiel e confiável.
+
+**Segundo Desafio:** A IA inicialmente não conseguia explicar de forma satisfatória o conceito de "amígdala" no contexto da procrastinação, confundindo com as tonsilas palatinas (da garganta).
+
+**Solução:** Incluí no prompt um trecho específico do PDF sobre o assunto e pedi para a IA se ater àquela definição: *"Utilize APENAS a seguinte passagem do PDF para definir a amígdala: 'A amígdala cerebral é um par de núcleos em formato de amêndoa localizado no interior de cada hemisfério do cérebro...'"*
+
+1. Resumos Estruturados 
 Resumo 1: Os Fundamentos da Gestão do Tempo
 
 Introdução
@@ -115,7 +217,7 @@ O "Banco de Reserva"
 
     Os titulares são as tarefas que você VAI fazer no dia
 
-Passo 5: Executar 
+Passo 5: Executar 🚀
 
 O Ciclo do Humor x Tarefa
 
@@ -148,4 +250,38 @@ Ciclo do Produtivo:
      "Aprenda a disciplinar seu desapontamento emocional"
 
 O que é felicidade na produtividade?
-É sacrificar um pouco dos prazeres imediatos agora para colher frutos no futuro
+É sacrificar um pouco dos prazeres imediatos agora para colher frutos no futuro.
+2. Glossário de Conceitos 📖
+Termo	Definição	Contexto	Exemplo
+Dissociação Cognitiva	Separar-se mentalmente das tarefas, registrando-as externamente	Passo 1 - Registrar	Ao invés de manter na cabeça que precisa comprar pão, anota em um papel ou app
+Prevenção de Dor	Tarefas que mantêm a vida como está; se não feitas, a vida piora	Passo 2 - Classificar	Pagar contas, fazer compras, levar o carro para revisão
+Produção de Ganho	Tarefas que levam ao crescimento e evolução	Passo 2 - Classificar	Estudar, fazer networking, planejar um negócio, ler um livro
+Tarefa de Borda	O micro movimento mais próximo que leva a uma tarefa complexa	Passo 3 - Fatiar	"Colocar a roupa de malhar" (ao invés de "malhar")
+Amígdala	Estrutura cerebral que processa emoções como medo e raiva	Passo 3 - Fatiar	Ativa o medo quando vê uma tarefa grande, levando à procrastinação
+Córtex Pré-frontal	Área cerebral responsável pelo raciocínio estratégico e complexo	Passo 3 - Fatiar	Fica passivo quando não há um plano para tarefas grandes
+Núcleo Accumbens	Estrutura do sistema de recompensa que prefere tarefas que gastam pouca energia	Passo 4 - Programar	Faz o cérebro escolher a tarefa mais fácil entre várias opções
+Super Ocupação Defensiva	Priorizar tarefas como fuga (por crise, prazo, recência ou barulho)	Passo 4 - Programar	Deixar tudo para a última hora e depois dizer "não tive tempo"
+Efeito Zeigarnik	O cérebro gasta mais energia pensando no que não fez do que no que fez	Passo 5 - Executar	Ficar ruminando sobre a tarefa não feita, gastando energia que poderia ter usado para fazê-la
+Entropia Psicológica	Estado de desorganização mental causado por tarefas não gerenciadas	Passo 4 - Programar	Sensação de caos e sobrecarga ao final do dia
+3. Prompts Reutilizáveis 🚀
+
+Salvei estes prompts para usar em futuras revisões ou aplicar em outros temas de estudo.
+markdown
+
+1.  **Resumo Estrutural:**
+    > "Com base nas fontes, crie um resumo estruturado sobre [TEMA ESPECÍFICO]. Organize em 5 tópicos principais, com uma introdução e uma conclusão. Dê ênfase aos [CONCEITOS CHAVE] e inclua exemplos práticos."
+
+2.  **Criação de Glossário:**
+    > "Extraia todos os termos técnicos relevantes das fontes e crie um glossário. Para cada termo, forneça: definição simples, contexto de uso no material, um exemplo prático."
+
+3.  **Guia de Implementação Prática:**
+    > "Crie um guia passo a passo para implementar [MÉTODO] na rotina de um [PÚBLICO ALVO, ex: 'profissional com alta demanda']. O guia deve ser prático, incluir um checklist e sugerir ferramentas para cada etapa."
+
+4.  **Geração de Perguntas de Estudo:**
+    > "Com base no conteúdo das fontes, gere 10 perguntas de múltipla escolha para testar meu conhecimento sobre [TEMA]. Inclua o gabarito e uma breve explicação para cada resposta correta."
+
+5.  **Comparação de Conceitos:**
+    > "Crie uma tabela comparativa entre [CONCEITO A] e [CONCEITO B] utilizando exclusivamente as fontes. Inclua definições, exemplos e situações de aplicação para cada um."
+
+6.  **Prompt Anti-Alucinação:**
+    > "[PERGUNTA OU SOLICITAÇÃO]. IMPORTANTE: Caso a informação não esteja nas fontes fornecidas, responda 'Informação não encontrada no material disponível'. Não invente ou adicione informações externas."
