@@ -140,7 +140,7 @@ Seu cérebro é um péssimo repositório de pendências. O ato de anotar proporc
     Redução do "ruído" mental causado por tarefas não registradas
 
 Técnica: Anote TUDO. Desde tarefas básicas até compromissos de longo prazo.
-Passo 2: Separar e Classificar 🔍
+Passo 2: Separar e Classificar 
 
 Toda tarefa se enquadra em uma das duas categorias:
 Prevenção de Dor	Produção de Ganho
@@ -217,7 +217,7 @@ O "Banco de Reserva"
 
     Os titulares são as tarefas que você VAI fazer no dia
 
-Passo 5: Executar 🚀
+Passo 5: Executar 
 
 O Ciclo do Humor x Tarefa
 
@@ -251,7 +251,8 @@ Ciclo do Produtivo:
 
 O que é felicidade na produtividade?
 É sacrificar um pouco dos prazeres imediatos agora para colher frutos no futuro.
-2. Glossário de Conceitos 📖
+
+2. Glossário de Conceitos 
 Termo	Definição	Contexto	Exemplo
 Dissociação Cognitiva	Separar-se mentalmente das tarefas, registrando-as externamente	Passo 1 - Registrar	Ao invés de manter na cabeça que precisa comprar pão, anota em um papel ou app
 Prevenção de Dor	Tarefas que mantêm a vida como está; se não feitas, a vida piora	Passo 2 - Classificar	Pagar contas, fazer compras, levar o carro para revisão
@@ -263,10 +264,11 @@ Núcleo Accumbens	Estrutura do sistema de recompensa que prefere tarefas que gas
 Super Ocupação Defensiva	Priorizar tarefas como fuga (por crise, prazo, recência ou barulho)	Passo 4 - Programar	Deixar tudo para a última hora e depois dizer "não tive tempo"
 Efeito Zeigarnik	O cérebro gasta mais energia pensando no que não fez do que no que fez	Passo 5 - Executar	Ficar ruminando sobre a tarefa não feita, gastando energia que poderia ter usado para fazê-la
 Entropia Psicológica	Estado de desorganização mental causado por tarefas não gerenciadas	Passo 4 - Programar	Sensação de caos e sobrecarga ao final do dia
-3. Prompts Reutilizáveis 🚀
+
+4. Prompts Reutilizáveis 
 
 Salvei estes prompts para usar em futuras revisões ou aplicar em outros temas de estudo.
-markdown
+
 
 1.  **Resumo Estrutural:**
     > "Com base nas fontes, crie um resumo estruturado sobre [TEMA ESPECÍFICO]. Organize em 5 tópicos principais, com uma introdução e uma conclusão. Dê ênfase aos [CONCEITOS CHAVE] e inclua exemplos práticos."
